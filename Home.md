@@ -69,12 +69,12 @@ Goes to Manager of Owner (manager must be assigned to user first)
 ### Upon Approval
 Update Approval Status to Approved <br/>
 Update Status to Open <br/>
-Email Alert - Email Position Approval Template
+Email Alert - Email Position Approval Template <br/>
 
 ### Upon Rejection
-Update Approval Status to Not Approved
-Update Status to Closed
-Email Alert - Email Position Rejection Template
+Update Approval Status to Not Approved <br/>
+Update Status to Closed <br/>
+Email Alert - Email Position Rejection Template <br/>
 
 ### Upon Recall
 Update Approval Status to Recalled
